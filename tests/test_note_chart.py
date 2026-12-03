@@ -12,7 +12,7 @@ import note_chart  # noqa: E402
 
 class NoteChartTests(unittest.TestCase):
     def setUp(self):
-        self.rows = note_chart.read_rows(REPO / "notes" / "data" / "step_parts.csv")
+        self.rows = note_chart.read_rows(REPO / "notes" / "step_parts.csv")
 
     def test_ten_models_biggest_step_first(self):
         self.assertEqual(len(self.rows), 10)

@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Draw the one chart in the note: what moves the average asking price, by GPU model.
 
-The numbers come from notes/data/step_parts.csv, which is copied from the
+The numbers come from notes/step_parts.csv, which is copied from the
 "what moved the average" lines printed by analysis/repricing.py on the full
 archive (151 snapshots, 20 November to 3 December 2026). Each number is the
 typical size of one cause of a 2-hour move in the average asking price, as a
@@ -9,7 +9,7 @@ percent of that price.
 
 Usage
   python3 analysis/note_chart.py
-  python3 analysis/note_chart.py --data notes/data/step_parts.csv --out notes/step_parts.png
+  python3 analysis/note_chart.py --data notes/step_parts.csv --out notes/step_parts.png
 """
 
 import argparse
@@ -94,7 +94,7 @@ def draw(rows, out_path):
 
 def main():
     parser = argparse.ArgumentParser(description="Draw the chart for the note")
-    parser.add_argument("--data", type=Path, default=REPO / "notes" / "data" / "step_parts.csv")
+    parser.add_argument("--data", type=Path, default=REPO / "notes" / "step_parts.csv")
     parser.add_argument("--out", type=Path, default=REPO / "notes" / "step_parts.png")
     args = parser.parse_args()
     draw(read_rows(args.data), args.out)

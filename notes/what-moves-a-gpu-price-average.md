@@ -63,7 +63,7 @@ Real mix effects exist too. On 24 November, 38 H100 SXM cards from one seller le
 
 ## What I predicted, and what happened
 
-On 25 November I wrote down four predictions, then tested them only on the 89 snapshots collected afterward.
+On 25 November I wrote down four predictions, then tested them only on the 89 snapshots collected afterward. They are in [predictions.md](predictions.md). I did not commit that file until 2 December, so the date rests on my word and not on a timestamp.
 
 | Prediction | Result on new data | Verdict |
 | --- | --- | --- |
@@ -83,4 +83,4 @@ I report the misses because they show how far to trust the rest. The direction o
 
 ## How this was built
 
-Code and tests are in this repository. The recorder is in `collectors/`, the analysis behind every number here is `analysis/repricing.py` and `analysis/noise_study.py`, and the chart is drawn by `analysis/note_chart.py` from `notes/data/step_parts.csv`. Claude wrote most of the code with me directing and checking it. Raw listings are not published, because the sites' terms limit redistribution. No sellers or machines are identified.
+Code and tests are in this repository. The recorder is in `collectors/`, the analysis behind every number here is `analysis/repricing.py` and `analysis/noise_study.py`, and the chart is drawn by `analysis/note_chart.py` from `notes/step_parts.csv`. Claude wrote most of the code with me directing and checking it. Raw listings are not published, because the sites' terms limit redistribution. No sellers or machines are identified.
